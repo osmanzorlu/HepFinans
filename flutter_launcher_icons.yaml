@@ -1,0 +1,8 @@
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo.png"
+  
+  # Android için ikonun beyaz yuvarlağa sıkışmasını engelleyen sihirli ayar:
+  adaptive_icon_background: "#0d533a" # Logonun dışındaki o koyu yeşil tonunun HEX kodu (veya siyah #000000 yapabilirsin)
+  adaptive_icon_foreground: "assets/logo.png"

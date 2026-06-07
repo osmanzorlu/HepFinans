@@ -1,0 +1,27 @@
+name: hepfinans
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Sadece bu satırı güncelledik (Modern ve güvenli aralık)
+
+dependencies:
+  flutter:
+    sdk: flutter
+  path: ^1.9.1
+  shared_preferences: ^2.5.5
+  sqflite: ^2.4.2+1
+  pdf: ^3.11.1
+  path_provider: ^2.1.3
+  share_plus: ^7.2.1
+  fl_chart: ^0.70.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
